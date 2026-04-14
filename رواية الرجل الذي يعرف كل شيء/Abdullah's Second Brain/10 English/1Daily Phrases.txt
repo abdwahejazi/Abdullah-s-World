@@ -1,0 +1,26 @@
+Front	Back
+"**Absurdity** _ ""focusing on the absurdity in the mundane"""	**ÇäÓÎÇáÉ ¯ ÇääÇåÙâèäªª _ ÇäÅÍÓÇÓ ÈÃæ ÔêÆÇë ÙÇÏêÇë ÌÏÇë äÇ åæ×â áêç® Êâèäç äåÇ ÊäÇÍØ ÊæÇâÖÇë åÖÍãÇë áê ÇäÍêÇÉ ÇäêèåêÉ® __ /_b_z__rd_ti/
+"**Self-deprecating** _ ""self-deprecating humor and ridiculing themselves to make a point"""	**ÇäÇæÊâÇÏ ÇäĞÇÊê ÇäÓÇÎÑªª _ êÕá ÔÎÕÇë êÓÎÑ åæ æáÓç ÈæáÓç® ÃÓäèÈ ÊèÇÖÙ Ğãê® __ /_self _depr_ke_t__¯
+"**Observer** _ ""perpetual observer rather than a true participant"""	**ÇäåÑÇâğÈªª _ ÔÎÕ êÑÇâÈ Ïèæ Ãæ êãèæ ÌÒÁÇë åæ ÇäÍÏË® êïÓÊÎÏå äèÕá ÇäÇæ×èÇÆê Ãè ÇäåÍää® __ /_b_z__rv_r/
+"**Jocular** _ ""become silly and jocular"""	**åÑğÍ ¯ çÇÒğäªª _ Îáêá ÇäØä èåÇÒÍ® ÃãËÑ ÑÓåêÉ åæ ªfunnyª¬ êïÓÊÎÏå áê ÇäãÊÇÈÉ ÇäÃÏÈêÉ® __ /_d__kj_l_r/
+"**Derail** _ ""derail serious conversations"""	"**êïÎÑÌ Ùæ ÇäåÓÇÑ ¯ êïÔÊğñÊªª _ ÅáÓÇÏ ÍèÇÑ ÌÇÏ ÈåèÖèÙ ÌÇæÈê® ÔÇÆÙ ÌÏÇë® Êâèäº ""stop derailing the conversation"". __ /d__re_l/"
+"**Solemn** _ ""solemn moments"""	**ÑÒêæ ¯ åçêÈ ¯ ÌÇÏªª _ äÍØÇÊ ĞÇÊ Ëâä ÙÇ×áê Ãè Ïêæê® êïÓÊÎÏå áê ÇäÌæÇÒÇÊ èÇäåèÇâá ÇäãÈêÑÉ® __ /_s_l_m/
+"**Levity** _ ""a fresh breath of levity"""	"**ÇäÎáÉ ¯ ÇäåÑÍªª _ ÏÙÇÈÉ ÊãÓÑ Ìè ÇäÌÏêÉ® Êâèäº ""a moment of levity"". __ /_lev_ti/"
+"**Fervor** _ ""his religious fervor"""	**ÇäÚêÑÉ ¯ ÇäÍåÇÓÉ ÇäÔÏêÏÉªª _ ÍåÇÓ Ùåêâ èÕÇÏâ¬ Ïêæê Ãè ÃêÏêèäèÌê® __ /_f__rv_r/
+"**Earnest** _ ""earnest act"""	"**ÕÇÏâ ¯ ÌÇÏ ¯ åïÎäğÕªª _ êÊÕÑá ÈæêÉ ÍâêâêÉ ÈäÇ Êãäá® ""in earnest"" = ÈÌÏêÉ áÙäêÉ® __ /___rn_ÓÊ¯"
+"**Partake** _ ""partake in"""	"**êïÔÇÑã ¯ êïÓçåªª _ åÔÇÑãÉ áê æÔÇ× Ãè ÊÌÑÈÉ® ÃÑâé åæ ªparticipateª® Êâèäº ""partake in the experience"". __ /p__r_te_k/"
+"**Cringeworthy** _ ""cringeworthy"""	**åÍÑÌ ¯ êÌÙäã ÊÊâäÕ åæ ÇäÍÑÌªª _ åèâá åÍÑÌ äÏÑÌÉ ÇäÊèÊÑ® ÔÇÆÙ ÌÏÇë áê ÇäÍÏêË Çäêèåê èÇäåÍÊèé® __ /_base_word_cringe_w__r_i/
+"**Compatible** _ ""very compatible with"""	"**åÊèÇáâ åÙªª _ ÇæÓÌÇå Èêæ ÔêÆêæ Ãè ÔÎÕêæ® ""we're compatible"" Ãè ""compatible with the idea"". __ /k_m_p_t_bl/"
+"**Arbitrarily** _ ""arbitrarily assigned a sense of shared importance"""	**ÈÔãä ÙÔèÇÆê ¯ ÇÙÊÈÇ×êªª _ êÍÏË ÈäÇ åÙêÇÑ åæ×âê® Êâèäç äÇæÊâÇÏ âÑÇÑ ÈäÇ åÈÑÑ® __ /___rb__tr_r_li/
+"**Earshot** _ ""she was out of earshot"""	"**åÏé ÇäÓåÙªª _ ""out of earshot"" = äÇ êÓåÙ® ""within earshot"" = âÑêÈ ãáÇêÉ ääÓåÙ® __ /___r__t/"
+"**Grumble** _ ""grumble about"""	"**êÊĞåÑ ¯ êÊÃááªª _ Ôãèé çÇÏÆÉ èåÊãÑÑÉ® ÃÎá åæ ªcomplainª® ""stop grumbling"" = È×ñä ÊĞåñÑ® __ /__r_mb_l/"
+"**Pleasantries** _ ""pleasantries"""	"**ÇäåÌÇåäÇÊ ¯ ÇäÙÈÇÑÇÊ ÇäÇÌÊåÇÙêÉªª _ ÇäãäÇå ÇäÎáêá áê ÈÏÇêÉ ÇäåÍÇÏËÇÊ® ""exchange pleasantries"" = êÊÈÇÏäèæ ÇäÍÏêË ÇäÇÌÊåÇÙê® __ /_pl_z_ntr_z/"
+"**Prerequisite** _ ""prerequisite for"""	"**ÔÑ× åÓÈâ ¯ åÊ×äÈ ÃÓÇÓêªª _ ÔêÁ äÇÒå âÈä ÔêÁ ÂÎÑ® ""a prerequisite for success"". __ /_pri__r_kw_z_t/"
+"**Prelude** _ ""was not a prelude to friendship"""	"**åâÏåÉ ¯ ÊåçêÏªª _ ÔêÁ êÓÈâ ÔêÆÇë ÃãÈÑ® ""a prelude to something bigger"". __ /_pre_lju_d/"
+"**Plunge** _ ""plunge right ahead with"""	"**êæÚåÓ ¯ êïâÏğå ÈäÇ ÊÑÏÏªª _ ÇäÏÎèä áê ÔêÁ ÈÍåÇÓ èÓÑÙÉ® ""take the plunge"" = êÊÎĞ âÑÇÑÇë ÌÑêÆÇë® __ /pl_nd_¯"
+"**Aversions** _ ""aversions"""	"**ÇäæáèÑ ¯ ÇäãÑÇçêÉ ÇäÌğÈğäñêÉªª _ åÔÇÙÑ ÑáÖ âèêÉ® ""have an aversion to"" = êæáÑ åæ® __ /__v__r__nz/"
+"**Encounters** _ ""during relatively brief encounters"""	**äâÇÁÇÊ ¯ åèÇÌçÇÊªª _ ÊÕÇÏáÇÊ Ãè äâÇÁÇÊ åÍÏÏÉ åÙ ÃÔÎÇÕ Ãè åèÇâá® __ /_n_ka_nt_rz/
+"**Expectation** _ ""without expectation of"""	"**ÇäÊèâÙ ¯ ÇäÇæÊØÇÑªª _ ""without expectation"" = Ïèæ ÇæÊØÇÑ åâÇÈä® êÕá ÙäÇâÉ åæáÊÍÉ® __ /__ksp_k_te___n/"
+"**Bonhomie** _ ""bonhomie"""	**Çä×êÈÉ ÇäåïÔÙñÉ ¯ ÇäÏáÁ ÇäÇÌÊåÇÙêªª _ Ìè åæ ÇäåÑÍ èÇä×êÈÉ ÇäÍâêâêÉ® ÃÕäçÇ áÑæÓê® __ /_b_n__mi_¯
+"**Misanthropes** _ ""misanthropes"""	"**ãÇÑçè ÇäÈÔÑªª _ ÃÔÎÇÕ êÊÍÇÔèæ ÇäÂÎÑêæ èêÔããèæ áê ×ÈêÙÉ ÇäÅæÓÇæ® ""misanthropic"" = ÕáÊç® __ /_m_s_n_ro_ps/"
+"**Introverts** _ ""people are fascinating to introverts"""	**ÇäÇæ×èÇÆêèæªª _ êÓÊåÏèæ ×ÇâÊçå åæ ÇäèÍÏÉ® êÎÊäáèæ Ùæ ÇäÎÌèäêæ _ âÏ êãèæèæ ÇÌÊåÇÙêêæ äãæ êÍÊÇÌèæ èâÊÇë ÎÇÕÇë® __ /__ntr_v__rts/
